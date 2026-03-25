@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>健康管家 - 智能健康管理应用</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/tabs.css">
+    <link rel="stylesheet" href="css/modules/dashboard.css">
+    <link rel="stylesheet" href="css/modules/diet.css">
+    <link rel="stylesheet" href="css/modules/weight.css">
+    <link rel="stylesheet" href="css/modules/exercise.css">
+    <link rel="stylesheet" href="css/modules/profile.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#667eea">
+</head>
+<body>
+    <div class="app-container">
+        <!-- 顶部Header -->
+        <header class="app-header">
+            <h1 id="header-title">仪表盘</h1>
+        </header>
+
+        <!-- 主内容区域 -->
+        <main class="app-main" id="module-container">
+            <!-- 模块内容会动态注入这里 -->
+        </main>
+
+        <!-- 底部Tab导航 -->
+        <nav class="tab-navigation">
+            <button class="tab-item active" data-tab="dashboard">
+                <span class="tab-icon">📊</span>
+                <span class="tab-label">仪表盘</span>
+            </button>
+            <button class="tab-item" data-tab="diet">
+                <span class="tab-icon">🍽️</span>
+                <span class="tab-label">饮食</span>
+            </button>
+            <button class="tab-item" data-tab="weight">
+                <span class="tab-icon">⚖️</span>
+                <span class="tab-label">体重</span>
+            </button>
+            <button class="tab-item" data-tab="exercise">
+                <span class="tab-icon">💪</span>
+                <span class="tab-label">运动</span>
+            </button>
+            <button class="tab-item" data-tab="profile">
+                <span class="tab-icon">👤</span>
+                <span class="tab-label">我的</span>
+            </button>
+        </nav>
+    </div>
+
+    <!-- 引入Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- 引入工具和数据 -->
+    <script src="js/utils/calculator.js"></script>
+    <script src="js/data/food-database.js"></script>
+
+    <!-- 引入核心架构 -->
+    <script src="js/data-manager.js"></script>
+    <script src="js/modules/base-module.js"></script>
+
+    <!-- 引入所有模块 -->
+    <script src="js/modules/dashboard.js"></script>
+    <script src="js/modules/diet.js"></script>
+    <script src="js/modules/weight.js"></script>
+    <script src="js/modules/exercise.js"></script>
+    <script src="js/modules/profile.js"></script>
+
+    <!-- 引入主应用 -->
+    <script src="js/app.js"></script>
+</body>
+</html>

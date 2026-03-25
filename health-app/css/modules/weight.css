@@ -1,0 +1,58 @@
+/* 体重模块样式 */
+
+.weight-module {
+    max-width: 800px;
+    margin: 0 auto;
+    padding-bottom: 20px; /* 额外底部间距 */
+}
+
+.current-weight-card {
+    text-align: center;
+    padding: 40px;
+    color: white;
+    margin-bottom: 24px;
+}
+
+.chart-card {
+    background: white;
+    padding: 24px;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 24px;
+}
+
+.chart-card h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+#weightChart {
+    max-height: 300px;
+}
+
+.quick-checkin {
+    background: white;
+    padding: 24px;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+}
+
+.quick-checkin h3 {
+    font-size: 1.25rem;
+    margin-bottom: 16px;
+}
+
+#weightCheckInForm {
+    display: flex;
+    gap: 12px;
+}
+
+#weightInput {
+    flex: 1;
+}
+
+#weightCheckInForm button {
+    width: auto;
+    padding: 12px 24px;
+}

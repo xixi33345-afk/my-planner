@@ -1,0 +1,75 @@
+/* 我的模块样式 */
+
+.profile-module {
+    max-width: 600px;
+    margin: 0 auto;
+    padding-bottom: 20px; /* 额外底部间距 */
+}
+
+.profile-card,
+.goals-card,
+.data-card {
+    background: white;
+    padding: 24px;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 20px;
+}
+
+.profile-card h3,
+.goals-card h3,
+.data-card h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.profile-info {
+    margin-bottom: 16px;
+}
+
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.info-item:last-child {
+    border-bottom: none;
+}
+
+.btn-edit {
+    width: 100%;
+    padding: 12px;
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.goal-item {
+    margin-bottom: 16px;
+}
+
+.goal-item label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: var(--text-secondary);
+}
+
+.goal-item input {
+    width: 100%;
+}
+
+.data-actions {
+    display: grid;
+    gap: 12px;
+}
+
+.data-actions button {
+    margin-bottom: 0;
+}

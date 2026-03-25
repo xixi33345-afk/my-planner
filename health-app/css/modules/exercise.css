@@ -1,0 +1,101 @@
+/* 运动模块样式 */
+
+.exercise-module {
+    max-width: 800px;
+    margin: 0 auto;
+    padding-bottom: 20px; /* 额外底部间距 */
+}
+
+.exercise-summary {
+    background: white;
+    padding: 24px;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.summary-label {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+}
+
+.summary-value {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--primary-color);
+    margin-bottom: 8px;
+}
+
+.summary-calories {
+    font-size: 1rem;
+    color: var(--text-secondary);
+}
+
+.exercise-types {
+    background: white;
+    padding: 24px;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 20px;
+}
+
+.exercise-types h3 {
+    font-size: 1.125rem;
+    margin-bottom: 16px;
+}
+
+.type-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.type-btn {
+    padding: 16px 8px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: var(--radius-md);
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.type-btn:active {
+    transform: scale(0.95);
+}
+
+.exercise-list {
+    background: white;
+    padding: 24px;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+}
+
+.exercise-list h3 {
+    font-size: 1.125rem;
+    margin-bottom: 16px;
+}
+
+.exercise-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    background: #f9fafb;
+    border-radius: var(--radius-sm);
+    margin-bottom: 12px;
+}
+
+.exercise-type {
+    font-weight: 700;
+    font-size: 1.125rem;
+    margin-bottom: 4px;
+}
+
+.exercise-details {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}

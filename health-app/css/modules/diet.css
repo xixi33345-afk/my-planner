@@ -1,0 +1,394 @@
+/* 饮食模块样式 */
+
+.diet-module {
+    max-width: 800px;
+    margin: 0 auto;
+    padding-bottom: 20px; /* 额外底部间距 */
+}
+
+.diet-summary-card {
+    background: white;
+    padding: 24px;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.summary-header {
+    margin-bottom: 20px;
+}
+
+.summary-label {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+}
+
+.summary-value {
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: var(--primary-color);
+}
+
+.progress-ring-container {
+    position: relative;
+    display: inline-block;
+    margin: 20px 0;
+}
+
+.progress-ring {
+    transform: rotate(-90deg);
+}
+
+.progress-ring-bg {
+    fill: none;
+    stroke: #e2e8f0;
+    stroke-width: 8;
+}
+
+.progress-ring-fill {
+    fill: none;
+    stroke: url(#gradient);
+    stroke-width: 8;
+    stroke-linecap: round;
+    transition: stroke-dasharray 0.5s ease;
+}
+
+.progress-center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--primary-color);
+}
+
+.macro-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.macro-item {
+    text-align: center;
+}
+
+.macro-label {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+}
+
+.macro-value {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.macro-bar {
+    height: 6px;
+    background: #e2e8f0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.macro-fill {
+    height: 100%;
+    transition: width 0.3s ease;
+}
+
+.macro-protein { background: #3b82f6; }
+.macro-carbs { background: #10b981; }
+.macro-fat { background: #ef4444; }
+
+.meals-grid {
+    display: grid;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.meal-card {
+    background: white;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.meal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.meal-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.meal-icon {
+    font-size: 1.5rem;
+}
+
+.meal-name {
+    font-weight: 600;
+    font-size: 1.125rem;
+}
+
+.meal-calories {
+    font-weight: 700;
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.expand-icon {
+    font-size: 1.5rem;
+    color: var(--text-muted);
+    transition: transform 0.3s ease;
+}
+
+.meal-card.expanded .expand-icon {
+    transform: rotate(90deg);
+}
+
+.meal-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+}
+
+.meal-card.expanded .meal-content {
+    max-height: 1000px;
+    padding: 0 20px 20px;
+}
+
+.food-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    background: #f9fafb;
+    border-radius: var(--radius-sm);
+    margin-bottom: 8px;
+}
+
+.food-name {
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.food-nutrients {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.food-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.food-cal {
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.btn-add-food {
+    width: 100%;
+    padding: 12px;
+    background: var(--bg-gradient);
+    color: white;
+    border: none;
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+.empty-meal {
+    text-align: center;
+    padding: 20px;
+    color: var(--text-secondary);
+}
+
+.water-card {
+    background: white;
+    padding: 24px;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+}
+
+.water-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.water-icon {
+    font-size: 1.5rem;
+}
+
+.water-label {
+    font-weight: 600;
+    font-size: 1.125rem;
+}
+
+.water-value {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 8px;
+}
+
+.water-bar {
+    width: 100%;
+    height: 10px;
+    background: #e2e8f0;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 16px;
+}
+
+.water-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #3b82f6, #06b6d4);
+    transition: width 0.3s ease;
+}
+
+.water-buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.btn-water {
+    padding: 10px;
+    background: #e0f2fe;
+    color: #0369a1;
+    border: none;
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-water:active {
+    transform: scale(0.95);
+}
+
+/* 食物选择对话框 */
+.food-dialog {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dialog-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.dialog-content {
+    position: relative;
+    background: white;
+    border-radius: var(--radius-lg);
+    width: 90%;
+    max-width: 500px;
+    max-height: 80vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.dialog-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.dialog-close {
+    background: none;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    color: var(--text-secondary);
+}
+
+.dialog-body {
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.food-search {
+    margin-bottom: 16px;
+}
+
+.food-categories {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+    overflow-x: auto;
+}
+
+.category-btn {
+    padding: 8px 16px;
+    background: white;
+    border: 2px solid #e2e8f0;
+    border-radius: 20px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.category-btn.active {
+    background: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+}
+
+.food-list {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.db-food-item {
+    padding: 12px;
+    border-radius: var(--radius-sm);
+    margin-bottom: 8px;
+    background: #f9fafb;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.db-food-item:hover {
+    background: #f1f5f9;
+}
+
+.db-food-name {
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.db-food-nutrients {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
